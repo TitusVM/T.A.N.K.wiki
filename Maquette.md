@@ -16,7 +16,7 @@ Lorsque le joueur sélectionne une salle de jeu, il peut alors y observer les jo
 Le joueur peut alors choisir un TANK et lorsque tous les joueurs ont choisit, la partie se lance. Il y aura certainement un timer de timeout pour éviter une sélection trop longue.
 
 # Phase de Préparation
-![image](uploads/c7d8e163af8f6bfdecb5fea9d37c1ae6/image.png)
+![image](uploads/54f92254e375e94681649500d0d1c58f/image.png)
 
 # Phase de Combat
-![image](uploads/7d2c6c7eb24018c1378627ccfacdc539/image.png)
+![image](uploads/6b316a1cd4c31e3fb5aa984a39b8592e/image.png)
