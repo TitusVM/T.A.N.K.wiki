@@ -1,11 +1,13 @@
 # Introduction
 T.A.N.K est un jeu multijoueur créé sur Unity faisant affronter des tanks entre eux. C'est un jeu se déroulant en tour par tour, une seule action est possible par tour. Le système de combat se repose sur le même schéma que le célèbre jeu <i>Worms</i>.
 
-![best-worms-game](uploads/782eb942c67b9ba13d9edc2de1aae77a/best-worms-game.jpg)
+![image](uploads/7d43a3525e33c342a8c96ffac41986d1/image.png)
+[Source Reddit](https://www.reddit.com/r/gaming/comments/bhysgr/has_everyone_forgot_this_amazing_game_worms_is/)
 
 Cependant ce qui peut paraitre long dans <i>Worms</i> est le fait de devoir attendre que chaque joueur joue son tour. Dans T.A.N.K tout les joueurs doivent valider leur action lors d'une phase de préparation puis ensuite quand tout les joueurs ont validé leur choix ou que le chronomètre de la phase est fini toutes les actions sont effectuées en même temps. Pour maitriser le jeu il faut donc faire preuve de lecture de son adversaire et d'anticipation.
 
 ![brawlbot](uploads/9c10c430220b8c2a4bd7036ad0db6d1c/brawlbot.png)
+Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
 # Objectifs principaux
 ## Partie en LAN
@@ -15,6 +17,7 @@ Le jeu se déroule dans un réseau local hébergé par l'un des joueurs. Comme c
 Plusieurs projectiles dans le jeu auront une physique, par exemple les missiles lancés depuis les tanks ont une courbure dûe à la gravité. D'autre objets peuvent rebondir contre les murs ou tomber dans un trou.
 
 ![brawlsbotPhy](uploads/eb532680736c3715abfce0f4680145c7/brawlsbotPhy.gif)
+Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
 ## Map
 Une carte de base est proposée pour essayer les divers atouts des tanks et spécialités du jeu.
@@ -25,6 +28,7 @@ Chaque tank aura le kit de base contenant un bond pour se déplacer et un missil
 Le modèle de base pourra poser une mine explosant au contact et une grenade sur retardateur.
 
 ![brawBotKit](uploads/830edd7a5a72cf0c5b72d55fc5e0d86a/brawBotKit.png)
+Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
 ## Phases du jeu
 Mise en place des différente phases du jeu.
@@ -53,4 +57,4 @@ Le mode 1 contre 1 est le mode de base, cependant un plus large choix de mode co
 Pour une expérience complète il est nécessaire de mettre a contribution le plus de sens possible, donc l'ouï. Une musique contribue grandement à l'identité d'un jeu vidéo.
 
 ## Eléments destructibles
-Toujours dans l'optique d'approfondir les possibilité du jeu et de stratégie utilisées par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir est nécessaire. De ce fait, le joueur pourra modeler la map à son avantage pour surprendre ses adversaires.
+Toujours dans l'optique d'approfondir les possibilité du jeu et de stratégie utilisées par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir est nécessaire. De ce fait, le joueur pourra modeler la map a son avantage pour surprendre ses adversaires.
