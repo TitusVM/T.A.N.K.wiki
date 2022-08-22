@@ -30,5 +30,5 @@
 
 
 
-![logoTransHeArc](uploads/6bf8b8a246fbe2b25e388d8d7788a08b/logoTransHeArc.png)
+
 <br>_Copyright HE-ARC, all rights reserved_
