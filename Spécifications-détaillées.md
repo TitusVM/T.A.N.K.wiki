@@ -34,3 +34,21 @@ Mise en place des différente phases du jeu.
 ## Assets
 Pour un meilleur rendu du jeu et une identité des [assets](https://kenney.nl/assets/tanks) sont utilisées.
 
+# Objectifs secondaires
+## Happenings
+Pour rendre le jeu plus imprévisible et donc plus palpitant, différente actions seront activé dans le jeu certain tour. Une frappe de napalm venant des air ou un changement de météo est à attendre et anticiper pour pouvoir gagner dans la bataille.
+
+## plus de tanks
+Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats.
+
+## plus de maps 
+Comme pour les différents tanks, un plus grand choix de map peut amener a jouer différemment, selon le nombre de joueur la map peut être plus ou moins grande.
+
+## Plusieurs modes de jeu
+Le mode 2 contre 2 est le mode de base, cependant un plus large choix de mode comme le tous contre tous ou des équipes plus ou moins nombreuses est prévue.
+
+## Bruitage et musique
+Pour une expérience complète il est nécessaire de mettre a contribution le plus de sens possible, donc l'ouï. Une musique contribue grandement à l'identité d'un jeu vidéo.
+
+## Eléments destructibles
+Toujours dans l'optique d'approfondir les possibilité du jeu et de stratégie utiliser par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir est nécessaire. De ce fait le joueur pour modeler la map a son avantage pour surprendre ses adversaires.
