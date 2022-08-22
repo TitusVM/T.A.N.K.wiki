@@ -21,12 +21,12 @@
 ## Réalisation
 - Exécutable
 - [Code source]
-- [Limitations et perspectives]
-- [Protocoles de Tests]
+- [Limitations et perspectives](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Limitations-et-perspectives)
+
 ## Présentation
 - [Slides]
 - [Vidéo de démonstration]
-- [Rapport]
+
 
 
 
