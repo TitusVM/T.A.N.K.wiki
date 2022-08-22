@@ -53,4 +53,4 @@ Le mode 1 contre 1 est le mode de base, cependant un plus large choix de mode co
 Pour une expérience complète il est nécessaire de mettre a contribution le plus de sens possible, donc l'ouï. Une musique contribue grandement à l'identité d'un jeu vidéo.
 
 ## Eléments destructibles
-Toujours dans l'optique d'approfondir les possibilité du jeu et de stratégie utilisées par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir est nécessaire. De ce fait, le joueur pourra modeler la map a son avantage pour surprendre ses adversaires.
+Toujours dans l'optique d'approfondir les possibilité du jeu et de stratégie utilisées par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir est nécessaire. De ce fait, le joueur pourra modeler la map à son avantage pour surprendre ses adversaires.
