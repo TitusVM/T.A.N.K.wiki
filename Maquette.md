@@ -22,8 +22,9 @@ Le joueur peut alors choisir un TANK et lorsque tous les joueurs ont choisit, la
 ![image](uploads/6b316a1cd4c31e3fb5aa984a39b8592e/image.png)
 
 # Maps
-[unknown.png.url](uploads/38cd4802ae01aac593a628668c6d7995/unknown.png.url)
+![MapTest](uploads/68c1a2d7195215e41c64187abd92cd7e/MapTest.png)
 
-[unknown.png.url](uploads/fa68bb4c843b61686983c521bc952da2/unknown.png.url)
+![map1](uploads/b5e9cafd4338d8f24d94a651a045af1f/map1.png)
 
-[unknown.png.url](uploads/8536ae9f8424848770f007262c8acf9f/unknown.png.url)
+![Map2](uploads/8417c17277d9f237028be4f60d0d438b/Map2.png)
+
