@@ -6,8 +6,8 @@
 - [Dorian Tan](mailto:dorian.tan@he-arc.ch)
 
 ## Analyse
-- [Cahier des Charges]
-- [Spécifications Détaillées]
+- [Cahier des Charges](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Cahier-des-charges)
+- [Spécifications Détaillées](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Spécifications-détaillées)
 
 ## Planification
 - [Gantt]
