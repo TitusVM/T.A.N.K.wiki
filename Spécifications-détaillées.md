@@ -28,6 +28,7 @@ Chaque tank aura le kit de base contenant un bond pour se déplacer et un missil
 Le modèle de base pourra poser une mine explosant au contact et une grenade sur retardateur.
 
 ![brawBotKit](uploads/830edd7a5a72cf0c5b72d55fc5e0d86a/brawBotKit.png)
+
 Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
 ## Phases du jeu
