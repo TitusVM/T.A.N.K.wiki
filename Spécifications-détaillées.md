@@ -1,4 +1,28 @@
+# Introduction
+T.A.N.K est un jeu multijoueur faisant affronter des tanks entre eux. C'est un jeu se déroulant en tour par tour, une seul action est possible d'effectuer pendant 1 tour. Le système de combat se repose sur le même schéma que le célèbre jeu <i>Worms</i>.
+
+![best-worms-game](uploads/782eb942c67b9ba13d9edc2de1aae77a/best-worms-game.jpg)
+
+Cependant ce qui peut paraitre long dans <i>Worms</i> est le fait de devoir attendre que chaque joueur joue son tour. Dans T.A.N.K tout les joueurs doivent valider leur action lors d'une phase de préparation puis ensuite quand tout les joueurs on validées leur choix ou que le chronomètre de la phase est fini toutes les actions sont effectué en même temps. Pour maitriser le jeu il faut donc faire preuve de lecture de son adversaire et d'anticipation
+.
+![brawlbot](uploads/9c10c430220b8c2a4bd7036ad0db6d1c/brawlbot.png)
+
 # Objectifs principaux
 ## Partie en LAN
-T.A.N.K est un jeu multijoueur où après une phase de préparation toute les actions validées par les joueurs sont effectuées en même temps. Le jeu se déroule dans un réseau local héberger par l'un des joueurs. Comme chaque actions est basé sur l'anticipation des autres joueurs, faire la partie sur une seul machin en local n'est donc pas une solution adéquate.
+Le jeu se déroule dans un réseau local héberger par l'un des joueurs. Comme chaque actions est basé sur l'anticipation des autres joueurs, faire la partie sur une seul machine en local n'est donc pas une solution adéquate.
+
+## Physique
+Plusieurs projectiles dans le jeu auront une physique, par exemple les missiles lancé depuis les tanks ont une courbure dû à la gravité. D'autre objets peuvent rebondir contre les murs ou tomber dans un trou.
+
+![brawlsbotPhy](uploads/eb532680736c3715abfce0f4680145c7/brawlsbotPhy.gif)
+
+## Map
+Une carte de base est proposé pour essayer les divers atouts des tanks et spécialités du jeu.
+
+## Tank et kit
+Chaque tank aura le kit de base contenant un bond pour se déplacer et un missile causant des dégâts modérer, puis 2 spécialités selon le modèle de tanks choisis.
+
+![brawBotKit](uploads/830edd7a5a72cf0c5b72d55fc5e0d86a/brawBotKit.png)
+
+## Phases du jeu
 
