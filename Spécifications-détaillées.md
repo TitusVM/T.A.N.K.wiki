@@ -1,5 +1,5 @@
 # Introduction
-T.A.N.K est un jeu multijoueur faisant affronter des tanks entre eux. C'est un jeu se déroulant en tour par tour, une seule action est possible d'effectuer pendant 1 tour. Le système de combat se repose sur le même schéma que le célèbre jeu <i>Worms</i>.
+T.A.N.K est un jeu multijoueur faisant affronter des tanks entre eux. C'est un jeu se déroulant en tour par tour, une seule action est possible par tour. Le système de combat se repose sur le même schéma que le célèbre jeu <i>Worms</i>.
 
 ![best-worms-game](uploads/782eb942c67b9ba13d9edc2de1aae77a/best-worms-game.jpg)
 
