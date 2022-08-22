@@ -11,7 +11,7 @@ Une équipe gagne quand chaque adversaire est détruit.
 - Créer une partie en LAN à plusieurs joueurs
 - Mettre en place la physique des tanks et des projectiles
 - Réaliser une carte avec des obstacles
-- Créer un tank avec un kits d'action
+- Créer un tank avec un kit d'actions
 - Création du jeu avec les phases de préparation et de combats
 - Utilisation des [assets](https://kenney.nl/assets/tanks) choisis pour visualiser les objets
 
