@@ -10,8 +10,8 @@
 - [Spécifications Détaillées](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Spécifications-détaillées)
 
 ## Planification
-- [Gantt]
-- [Tâches / Board sur GitLab]
+- [Gantt](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Gantt)
+- [Tâches / Board sur GitLab](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/boards)
 
 ## Conception
 - [Schémas UML]
