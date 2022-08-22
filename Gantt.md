@@ -1,5 +1,3 @@
-# Gantt
-
 ![image](uploads/f4199cd5a809401afd9cb258834a8439/image.png) - Updated 14:01 22.08.22
 
 
