@@ -3,8 +3,8 @@ T.A.N.K est un jeu multijoueur faisant affronter des tanks entre eux. C'est un j
 
 ![best-worms-game](uploads/782eb942c67b9ba13d9edc2de1aae77a/best-worms-game.jpg)
 
-Cependant ce qui peut paraitre long dans <i>Worms</i> est le fait de devoir attendre que chaque joueur joue son tour. Dans T.A.N.K tout les joueurs doivent valider leur action lors d'une phase de préparation puis ensuite quand tout les joueurs on validées leur choix ou que le chronomètre de la phase est fini toutes les actions sont effectué en même temps. Pour maitriser le jeu il faut donc faire preuve de lecture de son adversaire et d'anticipation
-.
+Cependant ce qui peut paraitre long dans <i>Worms</i> est le fait de devoir attendre que chaque joueur joue son tour. Dans T.A.N.K tout les joueurs doivent valider leur action lors d'une phase de préparation puis ensuite quand tout les joueurs on validées leur choix ou que le chronomètre de la phase est fini toutes les actions sont effectué en même temps. Pour maitriser le jeu il faut donc faire preuve de lecture de son adversaire et d'anticipation.
+
 ![brawlbot](uploads/9c10c430220b8c2a4bd7036ad0db6d1c/brawlbot.png)
 
 # Objectifs principaux
@@ -25,4 +25,12 @@ Chaque tank aura le kit de base contenant un bond pour se déplacer et un missil
 ![brawBotKit](uploads/830edd7a5a72cf0c5b72d55fc5e0d86a/brawBotKit.png)
 
 ## Phases du jeu
+Mise en place des différente phases du jeu.
+- Préparation: En premier lieu un chronomètre est lancé et c'est pendant cette phase que tout les joueurs peuvent choisir se qu'ils désirent effectuer pendant ce tour. Un fois toute les actions validées ou le chrono arrivant à sa fin la deuxième phase peut commencer.
+- Combats : Durant cette phase toute les actions enregistrer pendant le tour précédant sont lancer en même temps.
+- Analyse : Après toutes les actions effectuer, une analyse de la partie est lancer pour savoir si il y a des morts par exemple, ce qui lancerais potentiellement l'écran de fin de jeu.
+
+
+## Assets
+Pour un meilleur rendu du jeu et une identité des [assets](https://kenney.nl/assets/tanks) sont utilisées.
 
