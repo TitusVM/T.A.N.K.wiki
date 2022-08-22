@@ -17,6 +17,7 @@ Le jeu se déroule dans un réseau local hébergé par l'un des joueurs. Comme c
 Plusieurs projectiles dans le jeu auront une physique, par exemple les missiles lancés depuis les tanks ont une courbure dûe à la gravité. D'autre objets peuvent rebondir contre les murs ou tomber dans un trou.
 
 ![brawlsbotPhy](uploads/eb532680736c3715abfce0f4680145c7/brawlsbotPhy.gif)
+
 Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
 ## Map
