@@ -23,6 +23,8 @@ Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/d
 ## Map
 Une carte de base est proposée pour essayer les divers atouts des tanks et spécialités du jeu.
 
+![MapTest](uploads/ac8162e5338d8a9000d0d4bcc19bb56f/MapTest.png)
+
 ## Tank et kit
 Chaque tank aura le kit de base contenant un bond pour se déplacer et un missile causant des dégâts modérés, puis 2 spécialités selon le modèle de tanks choisis.
 
@@ -50,7 +52,11 @@ Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actio
 Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats. Des nouvelles capacités secondaires pour les tanks pourraient être un bouclier ou un tir fragmenté.
 
 ## plus de maps 
-Comme pour les différents tanks, un plus grand choix de map peut amener a jouer différemment, selon le nombre de joueur la map peut être plus ou moins grande.
+Comme pour les différents tanks, un plus grand choix de map peut amener à jouer différemment, selon le nombre de joueur la map peut être plus ou moins grande.
+
+![map1](uploads/6a918dc87a32da44d7aa94dfb89eff75/map1.png)
+
+![Map2](uploads/e1d3bf184de8a0a639fa7f58bc74f1bd/Map2.png)
 
 ## Plusieurs modes de jeu
 Le mode 1 contre 1 est le mode de base, cependant un plus large choix de mode comme le tous contre tous ou des équipes plus ou moins nombreuses est prévu.
@@ -59,4 +65,4 @@ Le mode 1 contre 1 est le mode de base, cependant un plus large choix de mode co
 Pour une expérience complète il est nécessaire de mettre a contribution le plus de sens possible, donc l'ouï. Une musique contribue grandement à l'identité d'un jeu vidéo.
 
 ## Eléments destructibles
-Toujours dans l'optique d'approfondir les possibilité du jeu et de stratégie utilisées par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir est nécessaire. De ce fait, le joueur pourra modeler la map a son avantage pour surprendre ses adversaires.
+Toujours dans l'optique d'approfondir les possibilité du jeu et de stratégie utilisées par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir est nécessaire. De ce fait, le joueur pourra modeler la map à son avantage pour surprendre ses adversaires.
