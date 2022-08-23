@@ -27,11 +27,16 @@ Une carte de base est proposée pour essayer les divers atouts des tanks et spé
 ## Tank et kit
 Chaque tank aura le kit de base contenant un bond pour se déplacer et un missile causant des dégâts modérés, puis 2 spécialités selon le modèle de tanks choisis.
 
-Le modèle de base pourra poser une mine explosant au contact et une grenade sur retardateur.
+Le modèle de base pourra lancer une grenade qui rebomdira une fois avant l'explosion et aura un bouclier directionel.
 
 ![brawBotKit](uploads/830edd7a5a72cf0c5b72d55fc5e0d86a/brawBotKit.png)
 
 Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
+
+### Types de tanks
+- support : lance un medikit et pose une une qui colle aux surfaces.
+- assassin : détient un grappin et des lame pour une attaque au corps à corps.
+- technicien : peut se rendre intengible, ce qui le rends incouchable et lance un pack de munition
 
 ## Phases du jeu
 Mise en place des différentes phases du jeu.
@@ -44,7 +49,13 @@ Pour un meilleur rendu du jeu et une identité des [assets](https://kenney.nl/as
 
 # Objectifs secondaires
 ## Happenings
-Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actions seront activées dans le jeu durant certains tours. Une frappe de napalm venant des airs ou un changement de météo (bourrasques changeant la physique des missiles) est à attendre et anticiper pour pouvoir gagner dans la bataille.
+Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actions seront activées dans le jeu durant certains tours.
+
+### Types
+- Frappe de napalm
+- Pluie de mine
+- changement de météo comme un vent qui modifie les trajectoire des projectiles et de la pluie qui rends les surface glissante.
+- pluie de météorites qui cause des trous dans la map.
 
 ## Plus de tanks
 Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats. Des nouvelles capacités secondaires pour les tanks pourraient être un bouclier ou un tir fragmenté.
