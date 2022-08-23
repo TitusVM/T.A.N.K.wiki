@@ -22,7 +22,7 @@ Plusieurs projectiles dans le jeu auront une physique, par exemple les missiles 
 Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
 ## Map
-Une carte de base est proposée pour essayer les divers atouts des tanks et spécialités du jeu.
+Une ![carte](Maquette) de base est proposée pour essayer les divers atouts des tanks et spécialités du jeu.
 
 ## Tank et kit
 Chaque tank aura le kit de base contenant un bond pour se déplacer et un missile causant des dégâts modérés, puis 2 spécialités selon le modèle de tanks choisis.
