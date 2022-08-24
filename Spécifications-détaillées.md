@@ -4,7 +4,7 @@ T.A.N.K est un jeu multijoueur créé sur Unity faisant affronter des tanks entr
 ![image](uploads/7d43a3525e33c342a8c96ffac41986d1/image.png)
 [Source Reddit](https://www.reddit.com/r/gaming/comments/bhysgr/has_everyone_forgot_this_amazing_game_worms_is/)
 
-Cependant ce qui peut paraître long dans <i>Worms</i> est le fait de devoir attendre que chaque joueur joue son tour. Dans T.A.N.K tous les joueurs doivent valider leur action lors d'une phase de préparation puis ensuite quand tous les joueurs ont validé leur choix ou que le chronomètre de la phase est fini toutes les actions sont effectuées en même temps. Pour maitriser le jeu il faut donc faire preuve de lecture de son adversaire et d'anticipation.
+Cependant ce qui peut paraître long dans <i>Worms</i> est le fait de devoir attendre que chaque joueur joue son tour. Dans T.A.N.K tous les joueurs doivent valider leur action lors d'une phase de préparation puis ensuite quand tous les joueurs ont validé leur choix ou que le chronomètre de la phase est fini, toutes les actions sont effectuées en même temps. Ainsi pour maitriser le jeu il faut donc faire preuve de lecture de son adversaire et d'anticipation.
 
 ![brawlbot](uploads/9c10c430220b8c2a4bd7036ad0db6d1c/brawlbot.png)
 Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
@@ -35,12 +35,12 @@ Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/d
 
 ## Phases du jeu
 Mise en place des différentes phases du jeu.
-- Préparation: en premier lieu un chronomètre est lancé et c'est pendant cette phase que tous les joueurs peuvent choisir ce qu'ils désirent effectuer pendant ce tour. Une fois toutes les actions validées ou le chrono arrivant à sa fin la deuxième phase peut commencer.
+- Préparation: En premier lieu un chronomètre est lancé et c'est durant cette phase que tous les joueurs peuvent choisir ce qu'ils désirent effectuer pendant ce tour. Une fois toutes les actions validées ou le chrono arrivant à sa fin la deuxième phase peut commencer.
 - Combats : Durant cette phase toutes les actions enregistrées pendant le tour précédent sont lancées en même temps.
-- Analyse : après toutes les actions effectuées, une analyse de la partie est lancée pour savoir s'il y a des morts par exemple, ce qui lancerait potentiellement l'écran de fin de jeu.
+- Analyse : Après toutes les actions effectuées, une analyse de la partie est lancée pour savoir s'il y a des morts par exemple, ce qui lancerait potentiellement l'écran de fin de jeu.
 
 ## Assets
-Pour un meilleur rendu du jeu et une identité des [assets](https://kenney.nl/assets/tanks) sont utilisés.
+Pour un meilleur rendu du jeu et une identité propre des [assets](https://kenney.nl/assets/tanks) sont utilisés.
 
 # Objectifs secondaires
 ## Happenings
@@ -55,15 +55,15 @@ Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actio
     - une pluie de météorites qui peuvent détruire des parties du terrain
 
 ## Plus de tanks
-Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats. Des nouvelles capacités secondaires pour les tanks pourraient être un bouclier ou un tir fragmenté.
+Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats.
 
 ### Types de tanks
-- un tank de soutien permettant de lancer un pack de soin qui soigne le premier tank qu'il rencontre, il peut aussi poser une mine sur n'importe quelle surface
-- le tank assassin est capacble de lancer un grapin pour s'approcher des ennemis, il possède aussi deux lames pour le combat au corps-à-corps
-- le technicien est capable de lancer un pack de munitions, il peut aussi se rendre intouchable (dans le sens où les fusées le traversent et il ne prend pas de dégâts en général)
+- Un tank de soutien permettant de lancer un pack de soin qui soigne le premier tank qu'il rencontre, il peut aussi poser une mine collante sur n'importe quelle surface
+- Le tank assassin est capacble de lancer un grapin pour s'approcher des ennemis, il possède aussi deux lames pour le combat au corps-à-corps
+- Le technicien est capable de lancer un pack de munitions, il peut aussi se rendre intouchable (dans le sens où les fusées le traversent et il ne prend pas de dégâts)
 
 ## Plus de maps 
-Comme pour les différents tanks, un plus grand choix de map peut amener a jouer différemment, selon le nombre de joueurs la map peut être plus ou moins grande.
+Comme pour les différents tanks, un plus grand choix de map peut amener à jouer différemment, selon le nombre de joueurs la map peut être plus ou moins grande.
 
 ## Plusieurs modes de jeu
 Le mode 1 contre 1 est le mode de base, cependant un plus large choix de mode comme le tous contre tous ou des équipes plus ou moins nombreuses est prévu.
