@@ -68,8 +68,8 @@ Comme pour les différents tanks, un plus grand choix de map peut amener a jouer
 ## Plusieurs modes de jeu
 Le mode 1 contre 1 est le mode de base, cependant un plus large choix de mode comme le tous contre tous ou des équipes plus ou moins nombreuses est prévu.
 
-## Bruitage et musique
-Pour une expérience complète il est nécessaire de mettre a contribution le plus de sens possible, donc l'ouï. Une musique contribue grandement à l'identité d'un jeu vidéo.
+## Bruitages et musique
+Pour une expérience complète il est nécessaire de mettre à contribution le plus de sens possible, dont l'ouï. Une musique contribue grandement à l'identité d'un jeu vidéo.
 
 ## Éléments destructibles
 Toujours dans l'optique d'approfondir les possibilités du jeu et de stratégie utilisées par les joueurs, des éléments avec lesquelles les joueurs peuvent interagir sont nécessaire. De ce fait, le joueur pourra modeler la map à son avantage pour surprendre ses adversaires.
