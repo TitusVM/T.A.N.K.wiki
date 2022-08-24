@@ -25,9 +25,15 @@ Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/d
 Une [carte](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Maquette) de base est proposée pour essayer les divers atouts des tanks et spécialités du jeu.
 
 ## Tank et kit
-Chaque tank aura le kit de base contenant un bond pour se déplacer et un missile causant des dégâts modérés, puis 2 spécialités selon le modèle de tanks choisis.
+Tous les tanks posséderons 4 slots d'actions chacun, 2 actions commune pour tous et 2 spécifiques au tank choisis. Lors de la phase de préparation, une seul action par tank est possible pendant cette phase.
 
-Le modèle de base pourra lancer une grenade qui rebomdira une fois avant l'explosion et aura un bouclier directionel.
+### Actions commune
+- Déplacement sous forme d'un bond selon la trajectoire définie.
+- Un tir de missile infligeant des dégats modérés.
+
+### Actions spécifique du tank de base
+- Lancement d'une grenade pouvant rebondir sur une surface avant explosion.
+- Déploiement d'un bouclier directionnel renvoyant les projectiles.
 
 ![brawBotKit](uploads/830edd7a5a72cf0c5b72d55fc5e0d86a/brawBotKit.png)
 
