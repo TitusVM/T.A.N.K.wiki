@@ -1,5 +1,5 @@
 # Introduction
-T.A.N.K est un jeu multijoueur créé sur Unity faisant affronter des tanks entre eux. Il se déroule en deux phases cruciales. La phase de préparation, ou chaque joueur choisit l'action qu'il souhaite entreprendre et la phase de combat qui se déclenche lorsque tous les joueurs ont choisi leur action. La phase de combat n'est rien d'autre que l'exécution simultanée de toutes les actions choisies auparavant par les joueurs. Le but du jeu est d'éliminer tous les adversaires. La structure de la carte et des actions possibles s'inspire des jeux [Worms](https://en.wikipedia.org/wiki/Worms_(series)) présentant un système similaire mais par du tour-par-tour au lieu des phases.
+T.A.N.K est un jeu multijoueur créé sur Unity faisant affronter des tanks entre eux. Il se déroule en deux phases cruciales. La phase de préparation, ou chaque joueur choisit l'action qu'il souhaite entreprendre et la phase de combat qui se déclenche lorsque tous les joueurs ont choisi leur action. La phase de combat n'est rien d'autre que l'exécution simultanée de toutes les actions choisies auparavant par les joueurs. Ensuite une phase de Happening qui déclenche les événements et met sur le terrain des objets de soutiens. Le but du jeu est d'éliminer tous les adversaires. La structure de la carte et des actions possibles s'inspire des jeux [Worms](https://en.wikipedia.org/wiki/Worms_(series)) présentant un système similaire mais par du tour-par-tour au lieu des phases.
 
 ![image](uploads/7d43a3525e33c342a8c96ffac41986d1/image.png)
 [Source Reddit](https://www.reddit.com/r/gaming/comments/bhysgr/has_everyone_forgot_this_amazing_game_worms_is/)
@@ -29,7 +29,7 @@ Tous les tanks posséderons 4 slots d'actions chacun, 2 actions commune pour tou
 
 ### Actions commune
 - Déplacement sous forme d'un bond selon la trajectoire définie.
-- Un tir de missile infligeant des dégats modérés.
+- Un tir de missile infligeant des dégâts modérés.
 
 ### Actions spécifique du tank de base
 - Lancement d'une grenade pouvant rebondir sur une surface avant explosion.
@@ -43,7 +43,8 @@ Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/d
 Mise en place des différentes phases du jeu.
 - Préparation: En premier lieu un chronomètre est lancé et c'est durant cette phase que tous les joueurs peuvent choisir ce qu'ils désirent effectuer pendant ce tour. Une fois toutes les actions validées ou le chrono arrivant à sa fin la deuxième phase peut commencer.
 - Combats : Durant cette phase toutes les actions enregistrées pendant le tour précédent sont lancées en même temps.
-- Analyse : Après toutes les actions effectuées, une analyse de la partie est lancée pour savoir s'il y a des morts par exemple, ce qui lancerait potentiellement l'écran de fin de jeu.
+- Happenings : Annonce ou exécute le prochain Happening de type évènement, ensuite ajoute de manière aléatoire des objets de soutiens.
+- Analyse : Effectué après la phase de combats et de Happenings, pour savoir si il y a des morts, si il y a une fin de partie ou si la partie continue et de remettre les tanks dans leurs états de base (sans les bouclier ou amélioration) et de recommencer la phase de préparation.
 
 ## Assets
 Pour un meilleur rendu du jeu et une identité propre des [assets](https://kenney.nl/assets/tanks) sont utilisés.
@@ -52,21 +53,26 @@ Pour un meilleur rendu du jeu et une identité propre des [assets](https://kenne
 ## Happenings
 Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actions seront activées dans le jeu durant certains tours. Ces différentes actions sont indépendantes des actions des joueurs.
 
-### Types
+### Happening de type évènement
 - Frappe de napalm (pluie de missiles)
 - Pluie de mines
 - Changement de météo 
     - un vent qui modifie les trajectoire des projectiles
     - de la pluie qui réduit le coefficient de friction des surfaces
     - une pluie de météorites qui peuvent détruire des parties du terrain
+    - 
+### Happening de type objets de soutiens
+- Pack de soins
+- Réduction de temps de latence
+- Amélioration des dégâts
 
 ## Plus de tanks
 Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats.
 
 ### Types de tanks
 - Un tank de soutien permettant de lancer un pack de soin qui soigne le premier tank qu'il rencontre, il peut aussi poser une mine collante sur n'importe quelle surface
-- Le tank assassin est capacble de lancer un grapin pour s'approcher des ennemis, il possède aussi deux lames pour le combat au corps-à-corps
-- Le technicien est capable de lancer un pack de munitions, il peut aussi se rendre intouchable (dans le sens où les fusées le traversent et il ne prend pas de dégâts)
+- Le tank assassin est capable de lancer un grapin pour s'approcher des ennemis, il possède aussi deux lames pour le combat au corps-à-corps
+- Le technicien est capable de lancer un pack de munitions, il peut aussi faire un tir d'artillerie (tir fractionné).
 
 ## Plus de maps 
 Comme pour les différents tanks, un plus grand choix de map peut amener à jouer différemment, selon le nombre de joueurs la map peut être plus ou moins grande.
