@@ -18,8 +18,6 @@ Le joueur peut alors choisir un TANK et lorsque tous les joueurs ont choisit, la
 # Phase de Préparation
 ![image](uploads/54f92254e375e94681649500d0d1c58f/image.png)
 
-Il sera possible de zoomer et bouger la vision sur la carte.
-
 # Phase de Combat
 ![image](uploads/6b316a1cd4c31e3fb5aa984a39b8592e/image.png)
 
