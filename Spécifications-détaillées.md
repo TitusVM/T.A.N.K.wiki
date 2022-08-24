@@ -33,11 +33,6 @@ Le modèle de base pourra lancer une grenade qui rebomdira une fois avant l'expl
 
 Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
-### Types de tanks
-- support : lance un medikit et pose une une qui colle aux surfaces.
-- assassin : détient un grappin et des lame pour une attaque au corps à corps.
-- technicien : peut se rendre intengible, ce qui le rends incouchable et lance un pack de munition
-
 ## Phases du jeu
 Mise en place des différentes phases du jeu.
 - Préparation: en premier lieu un chronomètre est lancé et c'est pendant cette phase que tous les joueurs peuvent choisir ce qu'ils désirent effectuer pendant ce tour. Une fois toutes les actions validées ou le chrono arrivant à sa fin la deuxième phase peut commencer.
@@ -52,13 +47,20 @@ Pour un meilleur rendu du jeu et une identité des [assets](https://kenney.nl/as
 Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actions seront activées dans le jeu durant certains tours.
 
 ### Types
-- Frappe de napalm
-- Pluie de mine
-- Changement de météo comme un vent qui modifie les trajectoire des projectiles et de la pluie qui rends les surface glissante.
-- Pluie de météorites qui cause des trous dans la map.
+- Frappe de napalm (pluie de missiles)
+- Pluie de mines
+- Changement de météo 
+    - un vent qui modifie les trajectoire des projectiles
+    - de la pluie qui réduit le coefficient de friction des surfaces
+    - une pluie de météorites qui peuvent détruire des parties du terrain
 
 ## Plus de tanks
 Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats. Des nouvelles capacités secondaires pour les tanks pourraient être un bouclier ou un tir fragmenté.
+
+### Types de tanks
+- un tank de soutien permettant de lancer un pack de soin qui soigne le premier tank qu'il rencontre, il peut aussi poser une mine sur n'importe quelle surface
+- le tank assassin est capacble de lancer un grapin pour s'approcher des ennemis, il possède aussi deux lames pour le combat au corps-à-corps
+- le technicien est capable de lancer un pack de munitions, il peut aussi se rendre intouchable (dans le sens où les fusées le traversent et il ne prend pas de dégâts en général)
 
 ## Plus de maps 
 Comme pour les différents tanks, un plus grand choix de map peut amener a jouer différemment, selon le nombre de joueurs la map peut être plus ou moins grande.
