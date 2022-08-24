@@ -54,8 +54,8 @@ Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actio
 ### Types
 - Frappe de napalm
 - Pluie de mine
-- changement de météo comme un vent qui modifie les trajectoire des projectiles et de la pluie qui rends les surface glissante.
-- pluie de météorites qui cause des trous dans la map.
+- Changement de météo comme un vent qui modifie les trajectoire des projectiles et de la pluie qui rends les surface glissante.
+- Pluie de météorites qui cause des trous dans la map.
 
 ## Plus de tanks
 Une plus grande variété de tanks et de kits permet un plus large panel de stratégie et de diversité lors des combats. Des nouvelles capacités secondaires pour les tanks pourraient être un bouclier ou un tir fragmenté.
