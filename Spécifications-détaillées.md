@@ -22,7 +22,7 @@ Plusieurs projectiles dans le jeu auront une physique, par exemple les missiles 
 Capture d'écran du jeu [Brawlbot de Plato](https://play.google.com/store/apps/details?id=com.plato.android&gl=th)
 
 ## Map
-Une [carte](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Maquette) de base est proposée pour essayer les divers atouts des tanks et spécialités du jeu.
+Une [carte](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Maquette) de base est proposée pour essayer les divers atouts des tanks et spécificité du jeu.
 
 ## Tank et kit
 Tous les tanks posséderons 4 slots d'actions chacun, 2 actions commune pour tous et 2 spécifiques au tank choisis. Lors de la phase de préparation, une seul action par tank est possible pendant cette phase.
@@ -44,7 +44,7 @@ Mise en place des différentes phases du jeu.
 - Préparation: En premier lieu un chronomètre est lancé et c'est durant cette phase que tous les joueurs peuvent choisir ce qu'ils désirent effectuer pendant ce tour. Une fois toutes les actions validées ou le chrono arrivant à sa fin la deuxième phase peut commencer.
 - Combats : Durant cette phase toutes les actions enregistrées pendant le tour précédent sont lancées en même temps.
 - Happenings : Annonce ou exécute le prochain Happening de type évènement, ensuite ajoute de manière aléatoire des objets de soutiens.
-- Analyse : Effectué après la phase de combats et de Happenings, pour savoir si il y a des morts, si il y a une fin de partie ou si la partie continue et de remettre les tanks dans leurs états de base (sans les bouclier ou amélioration) et de recommencer la phase de préparation.
+- Analyse : Effectué après la phase de combats et de Happenings, pour savoir si il y a des morts, si il y a une fin de partie ou si la partie continue et remet les tanks dans leurs états de base (sans les bouclier ou amélioration) et de recommencer la phase de préparation.
 
 ## Assets
 Pour un meilleur rendu du jeu et une identité propre des [assets](https://kenney.nl/assets/tanks) sont utilisés.
