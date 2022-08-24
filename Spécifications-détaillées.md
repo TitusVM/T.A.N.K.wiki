@@ -50,7 +50,7 @@ Pour un meilleur rendu du jeu et une identité propre des [assets](https://kenne
 
 # Objectifs secondaires
 ## Happenings
-Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actions seront activées dans le jeu durant certains tours.
+Pour rendre le jeu plus imprévisible et donc plus palpitant, différentes actions seront activées dans le jeu durant certains tours. Ces différentes actions sont indépendantes des actions des joueurs.
 
 ### Types
 - Frappe de napalm (pluie de missiles)
