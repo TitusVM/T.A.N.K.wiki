@@ -1,10 +1,10 @@
 # Limitations et perspectives
 
 ## Limitation
-- Dorianne Tanne
+- Titus Abele
 
 ## Perspective
-- plus avoir Dorianne Tanne dans l'équipe
+- plus avoir Titus Abele dans l'équipe
 
 
 
