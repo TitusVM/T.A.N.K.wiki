@@ -24,7 +24,7 @@
 - [Manuel de l'utilisateur](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/wikis/Manuel-Utilisateur)
 
 ## Présentation
-- [Slides]
+- [Slides](https://mega.nz/file/HodCHIRK#odt0ibllpVGf9LMpJM0AImVlNcK79uHbYZF8c8dn92w)
 - [Vidéo de démonstration]
 
 
