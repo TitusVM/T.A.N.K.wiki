@@ -7,6 +7,7 @@
 ## Manuel utilisateur
 
 Afin de se connecter au jeu, le joueur devra choisir un nom pour être sur le server, entre plusieurs utilisation il est retenu pour ne pas devoir le retaper à chaque connexion. Dans le cas d'une première connexion ou d'un choix de nom vide, le jeu lui attribuera un nom aléatoire de la structure "Player"+ nombre entre 0-999.
+Si le bouton pour lancer le jeu n'est pas actif, il faut controller sa connexion internet ou celle de photon, car sans il n'est pas possible de rejoindre le lobby.
 
 ## Lobby
 
