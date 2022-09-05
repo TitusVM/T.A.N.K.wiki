@@ -37,5 +37,6 @@ Pendant cette phase les points de vies des joueurs seront analysés et ceux ayan
 ### Happening
 
 Pendant cette phase des packs que soins seront mis aléatoirement sur la carte, et à leur collisions remontera les points de vie du tank.
-</br>
+<br>
+
 Une fois la partie finie un écran de fin se présente et le jeu se ferme après 10 secondes.
