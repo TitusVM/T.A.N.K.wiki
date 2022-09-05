@@ -8,7 +8,8 @@ Lors de la conception du projet, nous avons choisi Unity et Photon pour son aspe
 
 Avec les choix de nouvelles technologies, nous nous sommes basés sur plusieurs tutoriels très efficaces et bien faits. Ces derniers ont pris toute une journée à la réalisation et implémentation, mais étaient absolument cruciaux à la compréhension des mécaniques d’Unity et de Photon.
 
-- [Build a 2D Platformer Game in Unity | Unity Beginner Tutorial](https://www.youtube.com/watch?v=Ii-scMenaOQ)- [Unity Multiplayer Tutorial - Custom Matchmaking](https://www.youtube.com/watch?v=onDorc3Qfn0&t) 
+- [Build a 2D Platformer Game in Unity | Unity Beginner Tutorial](https://www.youtube.com/watch?v=Ii-scMenaOQ)
+- [Unity Multiplayer Tutorial - Custom Matchmaking](https://www.youtube.com/watch?v=onDorc3Qfn0&t) 
 
 ## Inconstance des erreurs
 
