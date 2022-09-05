@@ -20,6 +20,9 @@ Il était très difficile de trouver, réparer et reproduire des erreurs liées 
 
 Pendant la conception nous avons séparé la partie réseau de la partie jeu. Cette décision a mené à deux parties de code complètement séparées. Donc, lors du développement du jeu, nous avons codé les chars sans penser à la partie réseau pendant que la gestion du lobby et des rooms était en parallèle. Nous avons sous-estimé le temps, la charge et la complexité de la fusion entre la logique du jeu et la partie réseau. Ceci étant dû à la simplicité apparente des tutoriels en ligne.
 
+### Photon Pun 2
+La version gratuite de Photon limite à 20 connexions simultanées sur le serveur. Ceci ne nous a pas posé de problème lors du développement, cette contrainte est à prendre en compte si le jeu est distribué à plus grande échelle.
+
 ### Conséquences
 
 Dus aux grandes pertes de temps, nous avons pris la décision de continuer de débugguer les problèmes du multijoueur sur une branche appart ([combat](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3281-projet-p3-hes-ete/gr-2-tank/-/tree/combat )). Sur cette branche, se trouvent les derniers essais de réparer ou trouver des solutions pour les différentes erreurs rencontrées. Nous avons préparé une branche avec le jeu (en singleplayer) jouable sans la partie multijoueur ([final]()). Cette dernière contient les éléments artistiques de jeu comme les chars réellement dessinés ainsi que les bruitages  des attaques. 
